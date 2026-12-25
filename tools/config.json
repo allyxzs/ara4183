@@ -1,0 +1,33 @@
+{
+ "n": 4183,
+ "name": "Young Pets Chronicler",
+ "function": "Chronicler for young pets with a timeline, described photos, milestones and a look back",
+ "palette": "#fda4af",
+ "layout": "stack",
+ "port": 41830,
+ "defaults": [
+  24.0,
+  10.0,
+  4.0,
+  5.0
+ ],
+ "result": [
+  14.0,
+  2.8,
+  24.0,
+  41.67
+ ],
+ "inputs": [
+  "Timeline entries planned",
+  "Entries written",
+  "Entries per week",
+  "Weeks to cover"
+ ],
+ "outputs": [
+  "Entries remaining",
+  "Needed per week",
+  "Projected entries",
+  "Written so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"76\" r=\"24\" fill=\"#fda4af\"/><circle cx=\"30\" cy=\"48\" r=\"12\" fill=\"#fda4af\"/><circle cx=\"52\" cy=\"34\" r=\"12\" fill=\"#fda4af\"/><circle cx=\"74\" cy=\"34\" r=\"12\" fill=\"#fda4af\"/><circle cx=\"94\" cy=\"50\" r=\"12\" fill=\"#fda4af\"/></svg>"
+}
